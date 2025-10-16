@@ -64,8 +64,8 @@ It focuses on **data cleaning, exploration, and visualization** using Python lib
 ---
 
 ## 🧩 Project Structure
-├── Untitled27.ipynb
-├── Untitled28.ipynb
+├── 01_Data_Cleaning_and_Preprocessing.ipynb
+├── 02_Data_Analysis_and_Visualization.ipynb
 ├── Zomato.csv
 ├── Country-Code.xlsx
 └── README.md
